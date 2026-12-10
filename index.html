@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090a0f">
+  <title>Проверка на работу</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topline"><span class="dot"></span><span>PRIVATE SPACE</span></header>
+    <section id="loginView" class="panel">
+      <p class="eyebrow">SYSTEM CHECK</p>
+      <h1>Проверка на работу</h1>
+      <p class="muted">Пожалуйста, подтверди аккаунт Telegram, чтобы продолжить.</p>
+      <div id="telegramLogin" class="telegram-slot">
+        <p class="muted small">Виджет Telegram появится после настройки бота.</p>
+      </div>
+      <p id="loginMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section id="consentView" class="panel hidden">
+      <p class="eyebrow">ВАЖНАЯ ИНФОРМАЦИЯ</p>
+      <h1>Перед продолжением</h1>
+      <p class="muted">На этом сайте могут сохраняться время посещения, переходы между страницами, нажатые кнопки, отправленные ответы и выбранные реакции. Эти данные увидит владелец сайта. Текст, который ты только набираешь, но не отправляешь, не записывается.</p>
+      <div class="actions">
+        <button id="acceptConsent" class="primary">Продолжить</button>
+        <button id="declineConsent" class="secondary">Не давать согласие</button>
+      </div>
+      <p id="consentMessage" class="message"></p>
+    </section>
+
+    <section id="storyView" class="panel hidden">
+      <p class="eyebrow">A SMALL STORY</p>
+      <div class="progress"><span id="progressBar"></span></div>
+      <article id="stage" class="stage">
+        <p class="eyebrow">01 / INTRO</p>
+        <h1>Если ты это видишь, значит, пару дней работы были не зря.</h1>
+        <p class="muted">Здесь позже появится твоё личное вступление.</p>
+      </article>
+      <div class="actions">
+        <button id="nextButton" class="primary">Открыть дальше <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="adminView" class="panel hidden">
+      <p class="eyebrow">CONTROL ROOM</p>
+      <div class="admin-heading">
+        <div><h1>Админ-панель</h1><p class="muted">Журнал событий сайта</p></div>
+        <button id="logoutButton" class="secondary small-button">Выйти</button>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="eventCount">0</strong><span>Событий</span></div>
+        <div class="stat"><strong id="replyCount">0</strong><span>Ответов</span></div>
+      </div>
+      <div id="eventList" class="event-list"><p class="muted">Загрузка…</p></div>
+    </section>
+    <footer>PERSONAL PROJECT · 2026</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

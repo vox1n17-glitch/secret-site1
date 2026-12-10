@@ -1,0 +1,16 @@
+{
+  "name": "secret-site-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Telegram-gated personal website starter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
